@@ -1,0 +1,17 @@
+[
+  {
+    "username": "admin",
+    "password": "admin1",
+    "expired": "2026-12-29"
+  },
+  {
+    "username": "reseller1",
+    "password": "murbug15k",
+    "expired": "2025-08-25"
+  },
+  {
+    "username": "panelvip",
+    "password": "vipakses",
+    "expired": "2025-09-01"
+  }
+]
